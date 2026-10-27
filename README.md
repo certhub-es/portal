@@ -126,7 +126,7 @@ Standard `package.json` deploy script for S3 synchronization and CloudFront edge
 
 | Campus Subpage | Path | Vault Resource | Exam Count / Questions |
 | :--- | :--- | :--- | :--- |
-| **AWS Solutions Architect Associate (SAA-C03)** | `/aws/solutions-architect-associate/` | `solutions-architect-associate.json` | 4 Exams / 260 Questions |
+| **AWS Solutions Architect Associate (SAA-C03)** | `/aws/solutions-architect-associate/` | `solutions-architect-associate.json` | 7 Exams / 414 Questions |
 | **AWS AI Practitioner (AIF-C01)** | `/aws/ai-practitioner/` | `ai-practitioner.json` | 6 Exams / 280 Questions |
 
 ---
