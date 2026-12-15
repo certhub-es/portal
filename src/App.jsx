@@ -483,11 +483,11 @@ const PROVIDERS_DATA = [
     certifications: [
       {
         id: 'gh-actions',
-        code: 'GH-ACT',
+        code: 'GH-200',
         title: 'GitHub Actions',
         fullName: 'GitHub Actions Certification',
-        active: false,
-        url: '#',
+        active: true,
+        url: '/github/actions/',
         badgeImg: '/github/actions.png',
         desc: 'Automatización de flujos de trabajo CI/CD, creación de custom actions, runners autogestionados y seguridad.'
       },
